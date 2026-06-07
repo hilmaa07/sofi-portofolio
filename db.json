@@ -1,0 +1,99 @@
+{
+  "experiences": [
+    {
+      "id": "3",
+      "title": "Juara 1 - Lomba Eksibisi Popda Futsal Purbalingga",
+      "category": "Lomba",
+      "description": "Berhasil meraih juara 1 dalam ajang lomba popda futsal Purbalingga Jenjang SMK/SMA pada tahun 2025",
+      "year": "2025",
+      "image": "/lomba1.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Ekstrakurikuler Pramuka (SANKAR)",
+      "category": "Ekstrakurikuler",
+      "description": "Saya mengikuti eskul pramuka di sekolah. Saya menjabat sebagai Anggota Sie Evabang (Evaluasi dan Pengembangan). Disini saya banyak sekali mendapat teman baru dan pastinya sangat seru.",
+      "year": "2025-2026",
+      "image": "/experience1.jpeg"
+    },
+    {
+      "title": "Juara 1 Putri Soegarda Cup Tournament Futsal",
+      "category": "Lomba",
+      "description": "Saya mendapatkan kejuaraan futsal putri dalam ajang lomba Soegarda cup tournament futsal putri tahun 2025",
+      "year": "2025",
+      "image": "/lomba2.jpeg",
+      "id": "CwYIMJ9M4vg"
+    }
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "name": "Spectrum Jet Shoot",
+      "description": "Membuat project game untuk penilaian KIK/Pkkwu. Game ini adalah kategori game jet yang menembak lawan warna jet nya.",
+      "image": "/project1.png",
+      "technologies": [
+        "Scratch"
+      ],
+      "demoUrl": "",
+      "githubUrl": "",
+      "featured": true
+    },
+    {
+      "id": "2",
+      "name": "Desain  3D",
+      "description": "Design 3D membuat kursi menggunakan tools blender",
+      "image": "/project2.png",
+      "technologies": [
+        "Blender"
+      ],
+      "demoUrl": "",
+      "githubUrl": "",
+      "featured": true
+    },
+    {
+      "id": "3",
+      "name": "Website Rekomendasi Biji Kopi",
+      "description": "Website Front-End personal yang modern dan responsif. Dibangun dengan React.js, Vite, Bootstrap, PHP, Jsx dengan desain elegan.",
+      "image": "/project3.png",
+      "technologies": [
+        "React.js",
+        "Vite",
+        "Bootstrap",
+        "Html",
+        "PHP"
+      ],
+      "demoUrl": "",
+      "githubUrl": "https://github.com/hilmaa07/KopiPedia",
+      "featured": false
+    },
+    {
+      "id": "4",
+      "name": "Website Pariwisata Indonesia",
+      "description": "Website pariwisata yang berisikan atau mengenalkan wisata-wisata yang ada di Indonesia. Seperti gunung, pantai, dan lain-lain.",
+      "image": "/project4.png",
+      "technologies": [
+        "JavaScript",
+        "Html",
+        "CSS"
+      ],
+      "demoUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "name": "Website Portofolio",
+      "description": "Website portofolio yang di desain dengan elegan. Berisikan data diri yang lumayan lengkap serta beberapa project dan experience lainnya.",
+      "image": "/project5.png",
+      "technologies": [
+        "React.js",
+        "Jsx",
+        "Bootstrap"
+      ],
+      "demoUrl": "",
+      "githubUrl": "",
+      "featured": false,
+      "id": "zX437cZnkGA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
